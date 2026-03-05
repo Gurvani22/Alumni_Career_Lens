@@ -1,0 +1,8 @@
+streamlit
+pandas
+sentence-transformers
+umap-learn
+hdbscan
+scikit-learn
+numpy
+plotly
